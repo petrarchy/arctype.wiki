@@ -1,1 +1,1 @@
-Welcome to the arctype wiki!
+Welcome to the Arctype wiki!
